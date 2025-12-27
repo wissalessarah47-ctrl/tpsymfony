@@ -1,0 +1,30 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}Nos Produits{% endblock %}
+
+{% block body %}
+
+    Catalogue de Produits
+    
+    
+        {% for product in products %}
+        
+            
+                
+                
+                    {{ product.name }}
+                    {{ product.description|slice(0, 100) }}...
+                    
+                        {{ product.price }} €
+                        
+                            Stock: {{ product.stock }}
+                            Voir détails
+                        
+                    
+                
+            
+        
+        {% endfor %}
+    
+
+{% endblock %}

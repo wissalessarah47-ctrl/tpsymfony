@@ -1,0 +1,309 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\pc\\source\\repos\\tp3_formulaires\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\pc\\source\\repos\\tp3_formulaires\\README.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:README.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\pc\\source\\repos\\tp3_formulaires\\composer.lock||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:composer.lock||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\pc\\source\\repos\\tp3_formulaires\\composer.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:composer.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\pc\\source\\repos\\tp3_formulaires\\compose.yaml||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:compose.yaml||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\pc\\source\\repos\\tp3_formulaires\\compose.override.yaml||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:compose.override.yaml||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\pc\\source\\repos\\tp3_formulaires\\.gitignore||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:.gitignore||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\pc\\source\\repos\\tp3_formulaires\\.env.test||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:.env.test||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\pc\\source\\repos\\tp3_formulaires\\.env.dev||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:.env.dev||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\pc\\source\\repos\\tp3_formulaires\\.env||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:.env||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\pc\\source\\repos\\tp3_formulaires\\templates\\base.html.twig||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:templates\\base.html.twig||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\pc\\Source\\Repos\\tp3_formulaires\\templates\\cart\\show.html.twig||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:templates\\cart\\show.html.twig||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\pc\\Source\\Repos\\tp3_formulaires\\templates\\product\\list.html.twig||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:templates\\product\\list.html.twig||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\pc\\Source\\Repos\\tp3_formulaires\\src\\Form\\AddToCartType.php||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\Form\\AddToCartType.php||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\pc\\source\\repos\\tp3_formulaires\\src\\Controller\\CartController.php||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\Controller\\CartController.php||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\pc\\source\\repos\\tp3_formulaires\\src\\Controller\\ProductController.php||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\Controller\\ProductController.php||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\pc\\Source\\Repos\\tp3_formulaires\\src\\Service\\CartService.php||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\Service\\CartService.php||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\pc\\Source\\Repos\\tp3_formulaires\\src\\Entity\\Product.php||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\Entity\\Product.php||{8B382828-6202-11D1-8870-0000F87579D2}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "README.md",
+              "DocumentMoniker": "C:\\Users\\pc\\source\\repos\\tp3_formulaires\\README.md",
+              "RelativeDocumentMoniker": "README.md",
+              "ToolTip": "C:\\Users\\pc\\source\\repos\\tp3_formulaires\\README.md",
+              "RelativeToolTip": "README.md",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2025-12-27T08:19:10.366Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "composer.lock",
+              "DocumentMoniker": "C:\\Users\\pc\\source\\repos\\tp3_formulaires\\composer.lock",
+              "RelativeDocumentMoniker": "composer.lock",
+              "ToolTip": "C:\\Users\\pc\\source\\repos\\tp3_formulaires\\composer.lock",
+              "RelativeToolTip": "composer.lock",
+              "ViewState": "AgIAAKUAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-12-27T08:18:43.495Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "compose.yaml",
+              "DocumentMoniker": "C:\\Users\\pc\\source\\repos\\tp3_formulaires\\compose.yaml",
+              "RelativeDocumentMoniker": "compose.yaml",
+              "ToolTip": "C:\\Users\\pc\\source\\repos\\tp3_formulaires\\compose.yaml",
+              "RelativeToolTip": "compose.yaml",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003775|",
+              "WhenOpened": "2025-12-27T08:18:37.418Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "composer.json",
+              "DocumentMoniker": "C:\\Users\\pc\\source\\repos\\tp3_formulaires\\composer.json",
+              "RelativeDocumentMoniker": "composer.json",
+              "ToolTip": "C:\\Users\\pc\\source\\repos\\tp3_formulaires\\composer.json",
+              "RelativeToolTip": "composer.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-27T08:18:35.173Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "compose.override.yaml",
+              "DocumentMoniker": "C:\\Users\\pc\\source\\repos\\tp3_formulaires\\compose.override.yaml",
+              "RelativeDocumentMoniker": "compose.override.yaml",
+              "ToolTip": "C:\\Users\\pc\\source\\repos\\tp3_formulaires\\compose.override.yaml",
+              "RelativeToolTip": "compose.override.yaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003775|",
+              "WhenOpened": "2025-12-27T08:18:26.945Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": ".gitignore",
+              "DocumentMoniker": "C:\\Users\\pc\\source\\repos\\tp3_formulaires\\.gitignore",
+              "RelativeDocumentMoniker": ".gitignore",
+              "ToolTip": "C:\\Users\\pc\\source\\repos\\tp3_formulaires\\.gitignore",
+              "RelativeToolTip": ".gitignore",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-12-27T08:18:21.925Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": ".env",
+              "DocumentMoniker": "C:\\Users\\pc\\source\\repos\\tp3_formulaires\\.env",
+              "RelativeDocumentMoniker": ".env",
+              "ToolTip": "C:\\Users\\pc\\source\\repos\\tp3_formulaires\\.env",
+              "RelativeToolTip": ".env",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAABIAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-12-27T08:14:31.578Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "show.html.twig",
+              "DocumentMoniker": "C:\\Users\\pc\\Source\\Repos\\tp3_formulaires\\templates\\cart\\show.html.twig",
+              "RelativeDocumentMoniker": "templates\\cart\\show.html.twig",
+              "ToolTip": "C:\\Users\\pc\\Source\\Repos\\tp3_formulaires\\templates\\cart\\show.html.twig",
+              "RelativeToolTip": "templates\\cart\\show.html.twig",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-12-27T08:11:58.553Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "base.html.twig",
+              "DocumentMoniker": "C:\\Users\\pc\\source\\repos\\tp3_formulaires\\templates\\base.html.twig",
+              "RelativeDocumentMoniker": "templates\\base.html.twig",
+              "ToolTip": "C:\\Users\\pc\\source\\repos\\tp3_formulaires\\templates\\base.html.twig",
+              "RelativeToolTip": "templates\\base.html.twig",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAABgAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-12-27T08:10:06.617Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "list.html.twig",
+              "DocumentMoniker": "C:\\Users\\pc\\Source\\Repos\\tp3_formulaires\\templates\\product\\list.html.twig",
+              "RelativeDocumentMoniker": "templates\\product\\list.html.twig",
+              "ToolTip": "C:\\Users\\pc\\Source\\Repos\\tp3_formulaires\\templates\\product\\list.html.twig",
+              "RelativeToolTip": "templates\\product\\list.html.twig",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAuwB4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-12-27T08:09:36.107Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "AddToCartType.php",
+              "DocumentMoniker": "C:\\Users\\pc\\Source\\Repos\\tp3_formulaires\\src\\Form\\AddToCartType.php",
+              "RelativeDocumentMoniker": "src\\Form\\AddToCartType.php",
+              "ToolTip": "C:\\Users\\pc\\Source\\Repos\\tp3_formulaires\\src\\Form\\AddToCartType.php",
+              "RelativeToolTip": "src\\Form\\AddToCartType.php",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002338|",
+              "WhenOpened": "2025-12-27T08:07:17.04Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "CartController.php",
+              "DocumentMoniker": "C:\\Users\\pc\\source\\repos\\tp3_formulaires\\src\\Controller\\CartController.php",
+              "RelativeDocumentMoniker": "src\\Controller\\CartController.php",
+              "ToolTip": "C:\\Users\\pc\\source\\repos\\tp3_formulaires\\src\\Controller\\CartController.php",
+              "RelativeToolTip": "src\\Controller\\CartController.php",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002338|",
+              "WhenOpened": "2025-12-27T08:05:52.709Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ProductController.php",
+              "DocumentMoniker": "C:\\Users\\pc\\source\\repos\\tp3_formulaires\\src\\Controller\\ProductController.php",
+              "RelativeDocumentMoniker": "src\\Controller\\ProductController.php",
+              "ToolTip": "C:\\Users\\pc\\source\\repos\\tp3_formulaires\\src\\Controller\\ProductController.php",
+              "RelativeToolTip": "src\\Controller\\ProductController.php",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAuwBkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002338|",
+              "WhenOpened": "2025-12-27T08:04:33.085Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": ".env.dev",
+              "DocumentMoniker": "C:\\Users\\pc\\source\\repos\\tp3_formulaires\\.env.dev",
+              "RelativeDocumentMoniker": ".env.dev",
+              "ToolTip": "C:\\Users\\pc\\source\\repos\\tp3_formulaires\\.env.dev",
+              "RelativeToolTip": ".env.dev",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAANVSURBVDhPrZNfSFtnGMZ/55hzjFmO0yRrqPEPxElJtlndEsFmZXMXE2SKHQod82oIMnC3gzHYxW7cBt4MBrvYTWF/YFJBBLu5sTFk2G5LqUr91y5Q0ISmiTFNTzwmnvPt4rTRWrqLrQ98fB8P3/Pw8j7vKw0MDIiRkRH29vZ4HFRVRVVV1tbWCIfDAFRXVzM6OkoqlZIqH4UQjs7OToaHh4/IH8XS0hKFQoGtrS1cLhcAvb29\u002BHw\u002BUqnU4UdJkuRSqXRIHINhGBiGQSKRYG5ujmg0SjweJx6Po\u002Bs6hmEclyAfJ/4vHmtoGAZOpxOn08nGxgaDg4N0d3cjhKgcWX5U7njw2N/fB2BmZob6\u002BnqSySQejweAtrY2FhYWiMfj1NXVAbC\u002Bvo6iKA/kFTgkyQ5pYmICgObmZhRFQdM0MplMhWtpaaGxsZHt7W0AIpEIxWLxiJUNaXJyUmiahsNhFxsOh7EsC9M0KxWsrKygaRr9/f2VIDweD62trSQSicOx\u002Bbce/lfIq6ur5HI5QqEQoVAIIQQ3/75JNpulWNQpFnXa21\u002BgVC4xPz\u002BPXCUjV8lYwkIIcdwPRyAQoKGhgd3CLgBTs98RiUTxebxMX7oIQOBkA5s3NolGonw9fQEArbaWTPH2Q2YA0tjYmDj76lkWf7wCwPn1D8jv5Clkdbw\u002BHwBWrYGVreKefg/3U24ADqQy/me9sKOgeW0u/IMqOYLBILlcjtzdHQDSlw02X/uN1y\u002B\u002BxLVvFgHIfuLh5JcZnn/xOb764nMAThPj1oUmmi/dYeaNw0qffCjpdJrxd8fJ5wvk8wUEglfe72T67UW6\u002Bjro6usg3f0nb429ydRnszDlhyk/fZ92czv6Fw3eAEGzg6DZYRuapglA7EyM2JkYGe7wzGk3d5cl9OweenaPmhaJ5FYa946fE8VTnCiewpAN3vvjHLNd16lBoQZ7ZmXTNLEwOSiXOSiXUagiuZvknWQXuq6j6zqln9xQd0Dbxy78NOGniWvfbzD/4RXaeRlZkpElu3v3V0\u002BitF8GYJOr/B7KIBC4sdOrxsFH2reoqDyNPV7L4/u4cOGUfuUonngoUk9PjxgaGmL9xhoAv1z\u002BGafixBIm1v1NsEyrcpvYPVcVleWr18HgoV3\u002BB8ZCUZjzkVLEAAAAAElFTkSuQmCC",
+              "WhenOpened": "2025-12-27T07:53:20.659Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": ".env.test",
+              "DocumentMoniker": "C:\\Users\\pc\\source\\repos\\tp3_formulaires\\.env.test",
+              "RelativeDocumentMoniker": ".env.test",
+              "ToolTip": "C:\\Users\\pc\\source\\repos\\tp3_formulaires\\.env.test",
+              "RelativeToolTip": ".env.test",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-12-27T07:53:24.683Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "CartService.php",
+              "DocumentMoniker": "C:\\Users\\pc\\Source\\Repos\\tp3_formulaires\\src\\Service\\CartService.php",
+              "RelativeDocumentMoniker": "src\\Service\\CartService.php",
+              "ToolTip": "C:\\Users\\pc\\Source\\Repos\\tp3_formulaires\\src\\Service\\CartService.php",
+              "RelativeToolTip": "src\\Service\\CartService.php",
+              "ViewState": "AgIAACoAAAAAAAAAAAAAAAAAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002338|",
+              "WhenOpened": "2025-12-27T08:02:42.419Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Product.php",
+              "DocumentMoniker": "C:\\Users\\pc\\Source\\Repos\\tp3_formulaires\\src\\Entity\\Product.php",
+              "RelativeDocumentMoniker": "src\\Entity\\Product.php",
+              "ToolTip": "C:\\Users\\pc\\Source\\Repos\\tp3_formulaires\\src\\Entity\\Product.php",
+              "RelativeToolTip": "src\\Entity\\Product.php",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAAABgAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002338|",
+              "WhenOpened": "2025-12-27T07:58:23.995Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

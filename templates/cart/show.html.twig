@@ -1,0 +1,74 @@
+{# templates/cart/show.html.twig #}
+{% extends 'base.html.twig' %}
+
+{% block title %}Mon Panier{% endblock %}
+
+{% block body %}
+
+    Mon Panier
+    
+    {% for message in app.flashes('success') %}
+        
+            {{ message }}
+            
+        
+    {% endfor %}
+    
+    {% if cart is empty %}
+        
+            Votre panier est vide.
+            Continuer mes achats
+        
+    {% else %}
+        
+            
+                
+                    
+                        Produit
+                        Couleur
+                        Prix unitaire
+                        Quantité
+                        Sous-total
+                        Actions
+                    
+                
+                
+                    {% for key, item in cart %}
+                    
+                        
+                            
+                                
+                                {{ item.product.name }}
+                            
+                        
+                        {{ item.color }}
+                        {{ item.product.price }} €
+                        {{ item.quantity }}
+                        {{ item.subtotal|number_format(2, '.', ',') }} €
+                        
+                            
+                                Retirer
+                            
+                        
+                    
+                    {% endfor %}
+                
+                
+                    
+                        Total :
+                        {{ total|number_format(2, '.', ',') }} €
+                    
+                
+            
+        
+        
+        
+            Continuer mes achats
+            
+                Vider le panier
+                Valider la commande
+            
+        
+    {% endif %}
+
+{% endblock %}

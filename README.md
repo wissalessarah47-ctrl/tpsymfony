@@ -1,64 +1,87 @@
-
-# TP3 - Formulaires Symfony 2025/2026
-
 ## Étudiante
-Yousra Essakili - Groupe A 
+Wissal ESSARAH - Groupe A 
 
-## But du TP  
+But du TP
 
-Le but de ce TP est de construire un formulaire  en Symfony. 
+L’objectif principal de ce travail était de créer et manipuler un formulaire avec le framework Symfony.
 
-## Objectif
-Créer une page produit avec Symfony et un formulaire pour ajouter un produit au panier. Afficher un message de confirmation après la soumission.
+Objectif
 
-## Mon parcours pour ce TP 
-1. Création du projet Symfony
-- J’ai créé le projet Symfony vide pour démarrer le TP.
-  
-2. Création du contrôleur
-- Fichier : src/Controller/ProductController.php
-- Méthode show() qui rend le template product/show.html.twig.
-- Contrôleur créé avant la route YAML pour tester la logique PHP.
-  
-3. Création du template HTML
+Mettre en place une page affichant un produit, accompagnée d’un formulaire permettant de l’ajouter au panier. Une confirmation devait apparaître après l’envoi du formulaire.
 
--Import de Bootstrap 5.3** :
-     ```html
-     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
-     ```
-- Fichier : templates/product/show.html.twig
-- Contenu initial :
-  - Image du produit
-  - Nom, prix, description, caractéristiques
-  - Bouton « Add to Cart »
-  - Test de rendu pour s’assurer que la page s’affiche correctement.
-    
-4. Définition de la route
-- Fichier : config/routes/product.yaml product_show: path: /product controller: App\Controller\ProductController::show
-- Après ça, la route /product fonctionne.
+Déroulement du TP
 
-5. Création du formulaire Symfony
-- Fichier : src/Form/ProductType.php
-- Champs : - quantity (nombre) - color (sélection couleur)
-- Ajout du formulaire dans le contrôleur avec : \$form = \$this->createForm(ProductType::class); \$form->handleRequest(\$request);
+Initialisation du projet Symfony
 
-6. Test initial du formulaire
-- Utilisation de dd(\$data) pour vérifier la soumission :
- array:2 [ "quantity" => 2 "color" => "white" ] 
+J’ai commencé par générer un nouveau projet Symfony afin de disposer d’un environnement propre pour réaliser le TP.
 
-7. Gestion finale du formulaire et message flash
-- Remplacement de dd(\$data) par :
-  if (\$form->isSubmitted() && \$form->isValid()) { \$data = \$form->getData(); \$this->addFlash('success', 'Produit ajouté au panier !'); return \$this->redirectToRoute('product_show'); } - Dans Twig, avant le formulaire, j’affiche les messages flash : {% for label, messages in app.flashes %} {% for message in messages %} <div class="alert alert-success">{{ message }}</div> {% endfor %} {% endfor %}
+Mise en place du contrôleur
 
-## Résultat final
-- Page produit complète avec image et détails.
-- Formulaire Symfony fonctionnel.
-- Champs réinitialisés après soumission et message de confirmation affiché sur la même page.
+Fichier : src/Controller/ProductController.php
 
-## Remarques 
-- Annotations #[Route(...)] non utilisées à cause de la version de Symfony.
-- Route définie via YAML.
+Création de la méthode show() chargée d’afficher la vue product/show.html.twig.
 
-  
-<img width="1672" height="803" alt="TP3_Formulaire_image" src="https://github.com/user-attachments/assets/05f36558-4b2a-423b-92ac-2c6ce5ba2968" />
+Le contrôleur a d’abord été développé avant la configuration de la route afin de tester le rendu côté PHP.
 
+Réalisation du template HTML
+
+Intégration de Bootstrap 5.3 pour améliorer la mise en forme visuelle :
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+
+Fichier : templates/product/show.html.twig
+
+Contenu initial :
+
+une image représentant le produit
+
+ses informations (nom, prix, description, caractéristiques)
+
+un bouton “Add to Cart”
+
+Cette étape a permis de vérifier que l’affichage était correct avant d’ajouter le formulaire.
+
+Configuration de la route
+
+Fichier : config/routes/product.yaml
+Déclaration de la route product_show pointant vers ProductController::show.
+
+Après configuration, la page est bien accessible via /product.
+
+Création du formulaire Symfony
+
+Fichier : src/Form/ProductType.php
+
+Champs utilisés :
+
+quantity (valeur numérique)
+
+color (menu déroulant pour choisir la couleur)
+
+Le formulaire est instancié puis relié à la requête avec :
+\$form = \$this->createForm(ProductType::class); puis \$form->handleRequest(\$request);
+
+Premiers tests du formulaire
+
+Utilisation de dd() pour vérifier que les données saisies étaient bien récupérées :
+
+array:2 [
+  "quantity" => 2
+  "color" => "white"
+]
+
+
+Validation finale et message de confirmation
+
+Une fois le formulaire fonctionnel, dd() a été remplacé par l’ajout d’un message flash si la soumission est valide, puis redirection vers la même page.
+
+Dans le template Twig, les messages flash sont affichés au-dessus du formulaire pour informer l’utilisateur du succès de l’action.
+
+Résultat final
+
+Une page produit complète et lisible.
+
+Un formulaire Symfony opérationnel et relié à la page.
+
+Après validation, les champs reviennent à leur état initial et un message de confirmation apparaît.
